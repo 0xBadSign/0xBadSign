@@ -32,6 +32,7 @@ I also contribute fixes to open source blockchain projects: compilers, node clie
 | Project | Contribution |
 |---|---|
 | [Leo](https://github.com/aleo-labs-protocol/leo) · Aleo's zero-knowledge language compiler (Rust) | [Fix a compiler panic when a generic function calls a generic std function](https://github.com/aleo-labs-protocol/leo/pull/29710) |
+| [Leo](https://github.com/aleo-labs-protocol/leo) | [Monomorphize generic calls in the arguments of another call](https://github.com/aleo-labs-protocol/leo/pull/29712) |
 | [gortex](https://github.com/zzet/gortex) · code-intelligence engine for AI agents (Go) | [Keep test-file contracts out of orphan reports](https://github.com/zzet/gortex/pull/2515) |
 | [gortex](https://github.com/zzet/gortex) | [Limit contract orphans to the files a session edited](https://github.com/zzet/gortex/pull/2518) |
 
